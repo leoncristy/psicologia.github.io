@@ -4,6 +4,11 @@
 			<meta charset="utf-8"/>
 			<title>psicologia</title>
 			<link rel="stylesheet" href= "css/style.css"/>
+		<style type="text/css">
+		body {
+			background-color:#6b90d6}
+			h2 {color:blue}
+			</style>
 	</head>
 	<body>
 			<h1 class="titulo">psicologia</h1>
@@ -60,28 +65,30 @@
 <tr>
 
 
+				<h2>Queremos conocer tu opinion<h2>
 				<form action="#" method="post">
-						<p> Selecciona el destinatario de su mensajería: <input list="Destinatario"> </p>
-							<datalist id="Destinatario">
-								<option value="Servicio Técnico">
-								<option value="Servicio Teléfonico">
-								<option value="Servicio de Internet">
-								<option value="Otro">
-							</datalist>
-						<p> Nombre y apellidos: <input type="text" name="nombre" size="30" maxlength="30"> </p>
-						<p> Domicilio: <input type="text" name="domicilio" size="30" maxlength="30"> </p>
-						<p> Ciudad: <input type="text" name="ciudad" size="30" maxlength="30"> </p>
-						<p> Código Postal: <input type="text" name="código postal" size="10" maxlength="10"> </p>
-						<p> Provincia: <input type="text" name="provincia" size="30" maxlength="30"> </p>
-						<p> Teléfono: <input type="text" name="teléfono" size="15" maxlength="15"> </p>
-						<p> E-mail: <input type="email" name="correo" multiple size="30" maxlength="30"> </p>
-						<p> Fecha de nacimiento: <input type="text" name="fecha de nacimiento" size="30" minlength="30"> </p>
-						<p> Escribe tus comentarios aquí: </p> 
-							<textarea id="comentarios" name="comentarios" rows="4" cols="50" placeholder="Escribe aquí...">
-							</textarea>
-								<!--Botón de enviar-->
-									<hr>
-						<p> <input type="submit" value="Enviar formulario"> 
-								<!--Botón de borrar-->
-										<button type="reset"> Borrar </button>
-				
+			<p>Nombre y Apellido <input type="text" 
+				name="nombre" id="nombre" 
+				placeholder="Escribe aqui tu nombre y apellido" 
+				required 
+				minlength="3" 
+				maxlength="50" 
+				pattern="[A-Za-zÀ-ӱ\s]+"
+				title="El nombre solo debe debe contener letras y espacios">
+			</p>
+			<p>Email<input type="email" id="email" name="email" required></p>
+			<p>Escribe tus comentarios:</p>
+			<textarea name="comentarios" 
+				required
+				maxlength="500px"
+				rows="5px" cols="60px"
+				placeholder="escribe tu mensaje (maximo 500 caracteres)..."
+				></textarea>
+			<br>
+			<br>
+			<input class="enviar" type="submit" value="Enviar formulario">
+               		<input class="borrar" type="reset" value="Borrar">
+		</form>
+			
+
+</html>
